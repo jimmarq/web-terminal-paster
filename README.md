@@ -29,3 +29,8 @@ Technically, this script could be used to paste data anywhere you can type, but 
 
 - Because AutoHotkey only runs on Windows, this script only works on Windows.
 - Support for international characters has not been tested.
+- As stated in the [license](LICENSE), this script is provided as-is with no warranty.
+
+## Modifications
+
+- You are welcome to modify the script as you please. For example, you can change the command to run the script by changing `^!v` (control+alt+v) to an [AutoHotkey Hotkey](https://www.autohotkey.com/docs/v2/Hotkeys.htm) combination of your choosing.
